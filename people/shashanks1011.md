@@ -17,11 +17,13 @@ I build reliable software systems, machine learning pipelines, and automated gov
 
 ## Proof of work
 
-- [autoxgb#248: list_governed_experiments: flag experiments whose ledger hash chain is broken](https://github.com/esploro-group/autoxgb/pull/248)
+- [bondfoundry#92: verify bond curve parameters and yield calibration](https://github.com/esploro-group/bondfoundry/pull/92)
+- [bondfoundry#94: test portfolio duration and convexity calculations](https://github.com/esploro-group/bondfoundry/pull/94)
+- [bondfoundry#123: docs: update API specifications and usage guide](https://github.com/esploro-group/bondfoundry/pull/123)
 
 ## Experience
 
-Software engineer experienced in Python, XGBoost governance models, and open-source software development.
+Software engineer experienced in Python, financial modeling, governance, and open-source software development.
 
 ## How to reach me
 
