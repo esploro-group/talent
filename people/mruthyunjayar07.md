@@ -1,6 +1,6 @@
 ---
 github: mruthyunjayar07
-name: mruthyunjaya
+name: Mruthyunjaya
 headline: Information Science Student building python backend projects and open source contributor
 availability: open-to-offers
 open_to: part-time,full-time
