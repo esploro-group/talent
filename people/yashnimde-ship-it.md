@@ -8,7 +8,7 @@ work_mode: remote
 location: Mumbai, India
 timezone: UTC+5:30
 areas: Python, FastAPI, React, Next.js, PostgreSQL, Docker, LLM apps, open source
-links: https://github.com/yashnimde-ship-it, https://yash-nimde.vercel.app
+links: https://github.com/yashnimde-ship-it, https://yash-nimde.vercel.app, https://www.linkedin.com/in/yash-nimde-309596388
 ---
 
 ## What I can do for you
@@ -28,4 +28,4 @@ Second-year B.Tech Computer Engineering student at Atharva University, Mumbai. H
 
 ## How to reach me
 
-Through the GitHub and portfolio links above.
+Through the GitHub, portfolio and LinkedIn links above.
