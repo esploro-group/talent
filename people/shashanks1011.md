@@ -20,6 +20,7 @@ I build reliable software systems, machine learning pipelines, and automated gov
 - [bondfoundry#92: verify bond curve parameters and yield calibration](https://github.com/esploro-group/bondfoundry/pull/92)
 - [bondfoundry#94: test portfolio duration and convexity calculations](https://github.com/esploro-group/bondfoundry/pull/94)
 - [bondfoundry#123: docs: update API specifications and usage guide](https://github.com/esploro-group/bondfoundry/pull/123)
+- [autoxgb#248: feat(governance): flag experiments with broken ledger hash chain in list_experiments](https://github.com/esploro-group/autoxgb/pull/248)
 
 ## Experience
 
