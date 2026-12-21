@@ -1,13 +1,15 @@
-| github | IranVilacas |
-| name | Iran Vilacas |
-| headline | Junior software developer — Java, Spring Boot, Python and web apps |
-| availability | available-now |
-| open_to | full-time, contract, collaboration |
-| work_mode | remote |
-| location | Rio das Ostras, Brazil |
-| timezone | UTC-3 |
-| areas | Java, Spring Boot, Python, React, REST APIs, open source |
-| links | https://github.com/IranVilacas, https://www.linkedin.com/in/iran-vilacas-0ba99320a/, https://iranvilacas.github.io/iran-vilacas-portfolio/ |
+---
+github: IranVilacas
+name: Iran Vilacas
+headline: Junior software developer — Java, Spring Boot, Python and web apps
+availability: available-now
+open_to: full-time, contract, collaboration
+work_mode: remote
+location: Rio das Ostras, Brazil
+timezone: UTC-3
+areas: Java, Spring Boot, Python, React, REST APIs, open source
+links: https://github.com/IranVilacas, https://www.linkedin.com/in/iran-vilacas-0ba99320a/, https://iranvilacas.github.io/iran-vilacas-portfolio/
+---
 
 ## What I can do for you
 
@@ -15,7 +17,7 @@ I build and maintain web applications and APIs, fix bugs, and write tests and do
 
 ## Proof of work
 
-- Merged pull request in esploro-group/regulus: https://github.com/esploro-group/regulus/pull/175
+- [Merged fix for issue #150](https://github.com/esploro-group/regulus/pull/175) (merged in `esploro-group/regulus`)
 - Public projects and portfolio: https://github.com/IranVilacas
 
 ## Experience
