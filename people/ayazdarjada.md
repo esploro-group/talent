@@ -17,6 +17,7 @@ I work with Java and Python to develop backend applications, integrate REST APIs
 
 ## Proof of work
 
+- [Regulus #361](https://github.com/esploro-group/regulus/pull/361): implemented Spring Boot request correlation IDs with strict header validation, MDC cleanup and audit integration; added concurrency and HTTP integration tests.
 - [Regulus #351](https://github.com/esploro-group/regulus/pull/351): fixed locale-dependent A2A task status conversion in Java and verified 32 passing tests.
 - [Regllm #205](https://github.com/esploro-group/regllm/pull/205): prevented exports into the source records directory, added six regression cases and verified 683 passing unit and integration tests, with six optional skips.
 
