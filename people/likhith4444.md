@@ -7,7 +7,7 @@ open_to: full-time, contract, collaboration
 work_mode: remote, hybrid
 location: Seattle, USA
 timezone: UTC-8
-areas: Java, Spring Boot, AWS, Kubernetes, Python, backend APIs, Docker, CI/CD, audit logging
+areas: Java, Spring Boot, AWS, Kubernetes, Python, Docker, CI/CD, audit logging
 links: https://www.linkedin.com/in/likhithy44/, https://github.com/likhith4444
 ---
 
