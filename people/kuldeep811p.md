@@ -5,7 +5,7 @@ headline: Integrated M.Tech (AI/ML) Student | Python & Open-Source Developer
 availability: open-to-offers
 open_to: part-time, research, collaboration
 work_mode: remote
-location: Indore, India
+location: Bhopal, India
 timezone: Asia/Kolkata
 areas: Python, AI/ML, machine learning, data science, automation, C++, Java, open source
 links: https://github.com/kuldeep811p
