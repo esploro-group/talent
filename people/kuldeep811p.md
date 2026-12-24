@@ -22,4 +22,4 @@ I am an Integrated M.Tech student specialising in Artificial Intelligence and Ma
 
 ## How to reach me
 
-Through my [GitHub profile](https://github.com/kuldeep811p).
+Through the GitHub profile linked above.
