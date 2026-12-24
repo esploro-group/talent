@@ -23,3 +23,4 @@ I am an Integrated M.Tech student specialising in Artificial Intelligence and Ma
 ## How to reach me
 
 Through the GitHub profile linked above.
+Email - kuldeep811p@gmail.com
