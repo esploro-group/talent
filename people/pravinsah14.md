@@ -5,7 +5,7 @@ headline: Full-stack JavaScript, TypeScript and Python developer building web ap
 availability: available-now
 open_to: full-time, part-time, contract, collaboration
 work_mode: remote
-location: India
+location: Bengaluru, India
 timezone: UTC+5:30
 areas: Python, JavaScript, TypeScript, full-stack web, backend APIs, testing, open source
 links: https://github.com/pravinsah14
