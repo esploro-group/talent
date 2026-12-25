@@ -1,14 +1,16 @@
 ---
+
 github: saisindhuja-code
-name:Marubothula Sai Sindhuja
-headline:Computer Science Student | Python Developer | AI/ML & Open Source Enthusiast
+name: Marubothula Sai Sindhuja
+headline: Computer Science Student | Python Developer | AI/ML & Open Source Enthusiast
 availability: open-to-offers
-open_to:  internships, open-source, collaborations
+open_to: internships, open-source, collaborations
 work_mode: remote
-location:Hyderabad,India
+location: Hyderabad, India
 timezone: UTC+5:30
-areas:Python, AI/ML, Full-Stack Development, Open Source, Computer Vision, WebRTC
-links:https://sindhu-s-portfolio-nine.vercel.app, https://www.linkedin.com/in/marubothola-sai-sindhuja-8b9b0142b
+areas: Python, AI/ML, Full-Stack Development, Open Source, Computer Vision, WebRTC
+links: https://sindhu-s-portfolio-nine.vercel.app, https://www.linkedin.com/in/marubothola-sai-sindhuja-8b9b0142b
+
 ---
 
 ## What I can do for you
