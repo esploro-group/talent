@@ -21,7 +21,7 @@ Fixed a locale bug in regulus's LLM resilience preset matching: https://github.c
 
 ## Experience
 
-10+ years of Python backend engineering across fintech, edtech, and data platforms. Tech lead of a 5-engineer team at Quera, Iran's largest EdTech platform. Experience with PostgreSQL, Redis, Kubernetes, and CI/CD automation.
+10+ years of Python backend engineering across fintech, edtech, and data platforms. Tech lead of a 5-engineer team at Quera. Experience with PostgreSQL, Redis, Kubernetes, and CI/CD automation.
 
 ## How to reach me
 
