@@ -8,7 +8,7 @@ work_mode: remote
 location: Turin, Italy
 timezone: UTC+1
 areas: Python, FastAPI, AI agents/MCP, backend architecture, AWS
-links: https://github.com/MohammadaminAlbooyeh, https://pypi.org/project/chunkwise/
+links: https://github.com/MohammadaminAlbooyeh, https://www.linkedin.com/in/amin-albooyeh-95a541176/, https://github.com/MohammadaminAlbooyeh/steplot
 ---
 
 ## What I can do for you
@@ -17,7 +17,7 @@ I build production backend systems and AI agents in Python: FastAPI services, as
 
 ## Proof of work
 
-Fixed a locale bug in regulus's LLM resilience preset matching: https://github.com/esploro-group/regulus/pull/364. Also published chunkwise, an open-source text-chunking library for RAG, on PyPI.
+Fixed a locale bug in regulus's LLM resilience preset matching: https://github.com/esploro-group/regulus/pull/364. Also published steplot, an open-source agent step tracker, on PyPI.
 
 ## Experience
 
