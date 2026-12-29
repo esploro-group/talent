@@ -8,7 +8,7 @@ work_mode: remote
 location: Mathura, UP, India
 timezone: UTC+5:30
 areas: MCP, AI Agents, Python, TypeScript, NestJS, SQLite, Testing, Docker
-links: https://www.linkedin.com/in/shubham2k5, https://github.com/2k5shubham, https://doorvapublication.com
+links: https://www.shubhamchaudhary.work/, https://www.linkedin.com/in/shubham2k5, https://github.com/2k5shubham
 ---
 
 ## What I can do for you
@@ -17,13 +17,15 @@ I build backend services, MCP tool-gating integrations, and full-stack web appli
 
 ## Proof of work
 
+- [BondFoundry A2ARouter duplicate session_id guard and tests](https://github.com/esploro-group/bondfoundry/pull/252) (merged in `esploro-group/bondfoundry`)
+- [BondFoundry per-PolicyConfig tool-tier registry and decision provenance](https://github.com/esploro-group/bondfoundry/pull/195) (merged in `esploro-group/bondfoundry`)
 - [Closegate OrmAI database MCP server tool-gate example and e2e suite](https://github.com/esploro-group/closegate/pull/124) (merged in `esploro-group/closegate`)
 - [Closegate generic JSON webhook notifier and m9m workflow](https://github.com/esploro-group/closegate/pull/123) (merged in `esploro-group/closegate`)
 - [Closegate in-process ToolGate, Python HTTP client, and latency benchmark](https://github.com/esploro-group/closegate/pull/122) (merged in `esploro-group/closegate`)
 - [Closegate offline event-contract MCP tool-gate hook and e2e suite](https://github.com/esploro-group/closegate/pull/121) (merged in `esploro-group/closegate`)
 - [Regulus Python ADK kill-switch halt fix and regression test](https://github.com/esploro-group/regulus/pull/166) (merged in `esploro-group/regulus`)
 - [JSON output compatibility skill for coding agents](https://github.com/metraflaxtech-png/agent-toolbelt/pull/123) (merged in `metraflaxtech-png/agent-toolbelt`)
-- [Doorva Publication](https://doorvapublication.com) — live deployed web platform
+- [Portfolio](https://www.shubhamchaudhary.work/) and [Doorva Publication](https://doorvapublication.com) — live deployed web platforms
 
 ## Experience
 
