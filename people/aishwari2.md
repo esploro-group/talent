@@ -17,6 +17,7 @@ I'm an IT engineering student interested in data analytics, Python and AI applic
 
 ## Proof of work
 
+- [AutoXGB PR #639 (esploro-group/autoxgb)](https://github.com/esploro-group/autoxgb/pull/639) — Added `min=1` validation to `--n-samples`, `--horizon`, and `--steps` CLI options so non-positive values fail fast with exit code 2, with unit tests verifying training never starts.
 - [AutoXGB PR #417 (esploro-group/autoxgb)](https://github.com/esploro-group/autoxgb/pull/417) — Fixed `ModelEvaluator._detect_task()` to accept Python lists via `np.asarray()` when `task="auto"`, with regression tests for classification and regression.
 - [StudyFlow](https://github.com/Aishwari2/studyflow) — Personal project built to organize and streamline study workflows.
 - [DataStraw Smart Roster](https://github.com/Aishwari2/datastraw-smart-roster) — Data-focused roster management project.
