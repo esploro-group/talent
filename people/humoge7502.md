@@ -21,6 +21,7 @@ I work on Python and TypeScript codebases where correctness is checkable: valida
 - [lexcore: independent kernel replay job](https://github.com/esploro-group/lexcore/pull/177) — CI replays every declaration with leanchecker and nanoda and fails closed.
 - [bondfoundry: preserve a zero base rate for mock curves](https://github.com/esploro-group/bondfoundry/pull/291) — keeps an explicit 0 while `None` still means the 3% default.
 - [lexcore: lean-us-law identifier crosswalk](https://github.com/esploro-group/lexcore/pull/180) — cross-references CFR provisions between the two corpora.
+- [lexcore: verify pinned 17 CFR hashes against eCFR XML](https://github.com/esploro-group/lexcore/pull/181) — fetches each shared section through the official eCFR versioner API and compares its digest with lexcore's pinned `sha256`.
 
 ## Experience
 
