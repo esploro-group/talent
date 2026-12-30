@@ -1,14 +1,15 @@
-| github | iam-shivanshu |
-| --- | --- |
-| name | Shivanshu |
-| headline | AI agents, WhatsApp automation and business systems |
-| availability | open-to-offers |
-| open_to | contract, consulting |
-| work_mode | remote |
-| location | Gurugram, India |
-| timezone | UTC+5:30 |
-| areas | AI agents, WhatsApp automation, Python, business systems |
-| links | https://github.com/iam-shivanshu, https://www.youtube.com/@ShivanshuAIAutomation |
+---
+github: iam-shivanshu
+name: Shivanshu
+headline: AI agents, WhatsApp automation and business systems
+availability: open-to-offers
+open_to: contract, consulting
+work_mode: remote
+location: Gurugram, India
+timezone: UTC+5:30
+areas: AI agents, WhatsApp automation, Python, business systems
+links: https://github.com/iam-shivanshu, https://www.youtube.com/@ShivanshuAIAutomation
+---
 
 ## What I can do for you
 
