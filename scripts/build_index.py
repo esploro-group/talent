@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -22,12 +23,21 @@ LABEL = {"available-now": "**Available now**", "open-to-offers": "Open to offers
 
 def merged_prs(login: str) -> str:
     """Merged esploro-group pull requests, via the gh CLI (the maintainer runs this)."""
-    try:
-        out = subprocess.run(["gh", "api", "-X", "GET", "search/issues", "-f",
-                              f"q=org:esploro-group is:pr is:merged author:{login}", "--jq", ".total_count"],
-                             capture_output=True, text=True, check=True).stdout.strip()
-    except (OSError, subprocess.CalledProcessError):
-        return "?"
+    # The search API allows 30 requests a minute and the directory is larger than
+    # that, so wait out the limit instead of writing "?" into the table.
+    out = ""
+    for attempt in range(4):
+        try:
+            out = subprocess.run(["gh", "api", "-X", "GET", "search/issues", "-f",
+                                  f"q=org:esploro-group is:pr is:merged author:{login}", "--jq", ".total_count"],
+                                 capture_output=True, text=True, check=True).stdout.strip()
+            break
+        except OSError:
+            return "?"
+        except subprocess.CalledProcessError:
+            if attempt == 3:
+                return "?"
+            time.sleep(61)
     url = f"https://github.com/search?q=org%3Aesploro-group+is%3Apr+is%3Amerged+author%3A{login}&type=pullrequests"
     return f"[{out}]({url})"
 
