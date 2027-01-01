@@ -6,7 +6,7 @@ availability: open-to-offers
 open_to: part-time, contract, collaboration
 work_mode: remote
 timezone: UTC+8
-areas: Python, TypeScript, JavaScript, Kotlin, C/C++, full-stack development, web applications, backend APIs, developer tools, AI agents, Android, automation, software testing, embedded systems, signal processing
+areas: Full-stack Development, Python, TypeScript, AI Agents, Developer Tools, Software Testing, Embedded Systems, Signal Processing
 links: https://github.com/sanda-tt
 ---
 
