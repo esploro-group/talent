@@ -1,14 +1,15 @@
-| github | Tushar7777op |
-| --- | --- |
-| name | Tushar Sharma |
-| headline | Software and AI developer building practical web and AI products |
-| availability | open-to-offers |
-| open_to | contract, consulting |
-| work_mode | remote |
-| location | Delhi NCR, India |
-| timezone | UTC+5:30 |
-| areas | Python, Java, AI applications, web development, testing |
-| links | https://www.linkedin.com/in/tushar-sharma211, https://github.com/Tushar7777op |
+---
+github: Tushar7777op
+name: Tushar Sharma
+headline: Software and AI developer building practical web and AI products
+availability: open-to-offers
+open_to: contract, consulting
+work_mode: remote
+location: Delhi NCR, India
+timezone: UTC+5:30
+areas: Python, Java, AI applications, web development, testing
+links: https://www.linkedin.com/in/tushar-sharma211, https://github.com/Tushar7777op
+---
 
 ## What I can do for you
 
